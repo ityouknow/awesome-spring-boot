@@ -40,6 +40,7 @@
 
 ## 开源
 
+- [Spring Security OAuth2 第三方登录示例，用模拟 OAuth 服务在 CI 中测试 Google、GitHub 等八种登录](https://github.com/mockatoo/examples/tree/main/spring-security-spring-boot)
 - [纯洁的微笑 Spring Boot 示例](https://github.com/ityouknow/spring-boot-examples)
 - [Spring Boot 官方示例](https://github.com/spring-projects/spring-boot/tree/master/spring-boot-samples)  
 - [Spring Boot开源软件 云收藏](https://github.com/cloudfavorites/favorites-web)  
